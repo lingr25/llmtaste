@@ -29,7 +29,7 @@ from llmtaste.model.qwen_taste import QwenTasteModel
 from llmtaste.schema import TASTE_OUT_TOKEN
 
 DEFAULT_BASE_MODEL = "Qwen/Qwen3.5-2B"
-DEFAULT_HF_REPO = "lingr25/LLMTaste-Qwen3.5-2B"
+DEFAULT_HF_REPO = "love-harry/LLMTaste-Qwen3.5-2B"
 DEFAULT_LOCAL_CKPT = Path("checkpoints/qwen35_2b_taste_v3_balanced/stage2")
 DEFAULT_LOCAL_PROC = Path("data/processed")
 

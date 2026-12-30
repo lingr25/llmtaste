@@ -84,7 +84,7 @@ def stage_release(
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Stage and upload LLMTaste release to HuggingFace Hub.")
-    parser.add_argument("--repo-id", required=True, help="Target HF repo ID, e.g. lingr25/LLMTaste-Qwen3.5-2B")
+    parser.add_argument("--repo-id", required=True, help="Target HF repo ID, e.g. love-harry/LLMTaste-Qwen3.5-2B")
     parser.add_argument("--checkpoint-dir", type=Path, default=DEFAULT_CKPT)
     parser.add_argument("--processed-dir", type=Path, default=DEFAULT_PROC)
     parser.add_argument("--bundle-dir", type=Path, default=DEFAULT_BUNDLE)

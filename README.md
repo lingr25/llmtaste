@@ -6,6 +6,7 @@
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-green.svg)](pyproject.toml)
 [![Base Model](https://img.shields.io/badge/Base-Qwen3.5--2B-purple.svg)](https://huggingface.co/Qwen/Qwen3.5-2B)
+[![HuggingFace Weights](https://img.shields.io/badge/🤗_Weights-love--harry%2FLLMTaste--Qwen3.5--2B-yellow.svg)](https://huggingface.co/love-harry/LLMTaste-Qwen3.5-2B)
 
 LLMTaste gives a multimodal LLM both **taste input** (reading continuous chemical-flavor vectors synthesized from molecules/ingredients) and **taste output** (imagining or visually estimating a dish's continuous flavor vector from text or food photos, then inverting it into interpretable aroma notes, flavor radar cards, and indicative FEMA GRAS molecule recipes).
 
@@ -79,7 +80,7 @@ pip install -e ".[qwen,serve]"
 
 ### 2. Run the Demo (Auto-downloads Pretrained Adapters from HuggingFace)
 
-Once weights are published to HuggingFace (default repo configurable via `--hf-repo`), run:
+Pretrained lightweight weights (~199 MB) are hosted at [`love-harry/LLMTaste-Qwen3.5-2B`](https://huggingface.co/love-harry/LLMTaste-Qwen3.5-2B) and downloaded automatically by `examples/demo.py`:
 
 ```bash
 # Imagine flavor from text (or add --image path/to/food.jpg)
